@@ -1,0 +1,2 @@
+C:/Users/olgac/camille_teste_1/android/app/.cxx/Debug/38d332n4/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/olgac/camille_teste_1/android/app/.cxx/Debug/38d332n4/armeabi-v7a/CMakeFiles/rebuild_cache.dir
