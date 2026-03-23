@@ -1,0 +1,88 @@
+import 'package:camille_teste_1/app/demand_status/model/demand_item.dart';
+
+const List<DemandItem> demandItems = [
+  DemandItem(
+    team: 'AUTHENTICATION',
+    dateLabel: '06/02/2026',
+    component: 'DSInputText',
+    demand: 'suporte/uso de autovalidateMode',
+    status: DemandStatus.teamSideResolution,
+  ),
+  DemandItem(
+    team: 'AUTHENTICATION',
+    dateLabel: '06/02/2026',
+    component: 'DSInputSelect',
+    demand: 'corrigir overflow/ellipsis',
+    status: DemandStatus.waitingAnalysis,
+  ),
+  DemandItem(
+    team: 'CARTEIRA',
+    dateLabel: '19/02/2026',
+    component: 'BottomSheet',
+    demand: 'ajustar SafeArea',
+    status: DemandStatus.resolved,
+  ),
+  DemandItem(
+    team: 'PV',
+    dateLabel: '03/03/2026',
+    component: 'DSListText.checkbox',
+    demand: 'onCheckChanged nao repassado ao checkbox; follow-up pendente',
+    status: DemandStatus.resolved,
+  ),
+  DemandItem(
+    team: 'PV',
+    dateLabel: '12/03/2026',
+    component: 'AnnounceSemanticsEvent',
+    demand: 'ajustes pontuais em componentes que usam o evento',
+    status: DemandStatus.waitingAnalysis,
+  ),
+  DemandItem(
+    team: 'CROSS',
+    dateLabel: '12/03/2026',
+    component: 'DsButton',
+    demand: 'ajustes no button garantindo retrocompatibilidade',
+    status: DemandStatus.resolved,
+  ),
+  DemandItem(
+    team: 'LNO',
+    dateLabel: '13/03/2026',
+    component: 'DSTag',
+    demand: 'construtor .v2 com parte da API/UI atualizada',
+    status: DemandStatus.resolved,
+  ),
+  DemandItem(
+    team: 'SEGUROS',
+    dateLabel: '13/03/2026',
+    component: 'DSInputTextArea',
+    demand: 'publicar (estava em QA na epoca)',
+    status: DemandStatus.resolved,
+  ),
+  DemandItem(
+    team: 'PREMIUM',
+    dateLabel: '-',
+    component: 'Icones',
+    demand: 'adicoes na biblioteca',
+    status: DemandStatus.resolved,
+  ),
+  DemandItem(
+    team: 'CORE',
+    dateLabel: '-',
+    component: 'ND',
+    demand: 'ND',
+    status: DemandStatus.noStatus,
+  ),
+  DemandItem(
+    team: 'TIME CREDITO',
+    dateLabel: '24/02/2026',
+    component: 'DSTag',
+    demand: 'Documentacao do DSTag',
+    status: DemandStatus.resolved,
+  ),
+  DemandItem(
+    team: 'TIME SCORE',
+    dateLabel: '-',
+    component: 'DSTag',
+    demand: 'DsTag: nao necessaria implementacao',
+    status: DemandStatus.notApplicable,
+  ),
+];

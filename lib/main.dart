@@ -1,26 +1,8 @@
-import 'package:camille_teste_1/app/galery/repositories/marvel_repository.dart';
-import 'package:camille_teste_1/app/galery/screens/splash_screen.dart';
-import 'package:camille_teste_1/dependence_injection/service_locator.dart';
+import 'package:camille_teste_1/app/demand_status/screens/demand_status_dashboard_screen.dart';
 import 'package:flutter/material.dart';
-import 'package:camille_teste_1/app/galery/provider/character_provider.dart';
-import 'package:provider/provider.dart';
 
-void main() async {
-  WidgetsFlutterBinding.ensureInitialized();
-  setupServiceLocator();
-
-  runApp(
-    MultiProvider(
-      providers: [
-        ChangeNotifierProvider(
-          create: (_) => CharacterProvider(
-            serviceLocator.get<MarvelRepository>(),
-          ),
-        ),
-      ],
-      child: const MyApp(),
-    ),
-  );
+void main() {
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
@@ -30,7 +12,12 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: SplashScreen(),
+      title: 'Demandas e status',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF0B132B)),
+        useMaterial3: true,
+      ),
+      home: const DemandStatusDashboardScreen(),
     );
   }
 }
